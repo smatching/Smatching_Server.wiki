@@ -6,7 +6,7 @@
 
 -----
 
-### API 명세서
+### [API 명세서](https://github.com/smatching/Smatching_Server/wiki#api-%EB%AA%85%EC%84%B8%EC%84%9C)
 
 #### 로그인 화면
 
