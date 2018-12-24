@@ -1,3 +1,3 @@
-## API 명세서
+Welcome to the Smatching_Server wiki!
 
-```BASE URL : 54.180.16.120:8080```
+# API 명세서 위키
