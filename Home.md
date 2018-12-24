@@ -13,10 +13,8 @@ URI 명세서, API 명세서를 제공합니다.
 -----
 
 ## API 명세서  
-
-```
-기능명 - HTTP Method : Request Data / 정상 Response Data
-```
+* [API 명세서](https://github.com/smatching/Smatching_Server/wiki#api-%EB%AA%85%EC%84%B8%EC%84%9C) - 클라이언트 뷰 관점에서 작성
+* 기능명 - HTTP Method : Request Data / 정상 Response Data
 
 ### 로그인 화면
 
