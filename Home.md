@@ -15,7 +15,7 @@ URI 명세서, API 명세서를 제공합니다.
 ## API 명세서  
 
 ```
-기능명 - HTTP Method : Request Datas / 정상 Response Datas
+기능명 - HTTP Method : Request Data / 정상 Response Data
 ```
 
 ### 로그인 화면
