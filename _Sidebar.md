@@ -1,8 +1,8 @@
-#### [위키 홈](https://github.com/smatching/Smatching_Server/wiki)
+### [위키 홈](https://github.com/smatching/Smatching_Server/wiki)
 
 ------
 
-#### 로그인 화면
+### 로그인 화면
 
 [로그인](https://github.com/smatching/Smatching_Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8)
 
