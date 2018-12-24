@@ -8,7 +8,7 @@ URI 명세서, API 명세서를 제공합니다.
 
 ## URI 명세서
 
-* [URI 명세서](https://github.com/smatching/Smatching_Server/wiki/URI-%EB%AA%85%EC%84%B8%EC%84%9C)
+* [URI 명세서](https://github.com/smatching/Smatching_Server/wiki/URI-%EB%AA%85%EC%84%B8%EC%84%9C) - DB 테이블 관점에서 작성
 
 -----
 
