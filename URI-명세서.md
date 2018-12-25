@@ -15,7 +15,7 @@
 | 메소드 | 경로                                      | 설명                   |
 | ------ | ---------------------------------------- | ---------------------- |
 | GET    | /notices/list?request_num=10&exist_num=0 | 지원공고 리스트 전체검색 |
-| GET    | ~~/notices/list?~~                       | ~~지원공고 리스트 맞춤검색~~ |
+| GET    | ~~/notices/list?cond_idx=111~~           | ~~지원공고 리스트 맞춤검색~~ |
 | GET    | /notices/detail/{noticeIdx}              | ~~지원공고 상세조회~~   |
 | POST   | /notices                                 | ~~지원공고 추가~~       |
 
