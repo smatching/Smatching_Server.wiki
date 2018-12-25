@@ -29,7 +29,7 @@ URI 명세서, API 명세서를 제공합니다.
 ### 홈 탭
 
 * [메인화면 정보](https://github.com/smatching/Smatching_Server/wiki/%EB%A9%94%EC%9D%B8%ED%99%94%EB%A9%B4-%EC%A0%95%EB%B3%B4)- GET : 토큰(생략가능) / 전체지원사업 4건, 맞춤지원사업 3건(토큰없으면 null), 닉네임(토큰없으면 null)
-* 전체지원사업 목록 조회 - GET : 요청할 개수, 이미 띄워져있는 개수 / 검색된 전체 개수, 공고정보들
+* [전체지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EC%A0%84%EC%B2%B4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C) - GET : 요청할 개수, 이미 띄워져있는 개수 / 검색된 전체 개수, 공고정보들
 
 ### 맞춤지원 탭
 
