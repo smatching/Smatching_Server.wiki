@@ -60,7 +60,7 @@ URI 명세서, API 명세서를 제공합니다.
 
 ### 맞춤조건 탭
 
-* 맞춤조건 조회 **(홈 탭과 동일)** - GET : 토큰 / 유저가 설정한 맞춤조건 개수, **(Array)-**[~~닉네임~~, 이 조건에 해당하는 맞춤지원사업 개수, 맞춤조건 설정 정보들...]
+* [맞춤조건 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A1%B0%EA%B1%B4-%EC%A1%B0%ED%9A%8C) **(홈 탭과 동일)** - GET : 토큰 / 유저가 설정한 맞춤조건 개수, **(Array)-**[~~닉네임~~, 이 조건에 해당하는 맞춤지원사업 개수, 맞춤조건 설정 정보들...]
 
 * [맞춤지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C) **(홈 탭과 동일)** - GET : 맞춤조건 인덱스, 요청할 개수, 이미 띄워져있는 개수 / **Array-**[지원사업 정보들]
 
