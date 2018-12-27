@@ -15,7 +15,7 @@
 | 메소드 | 경로                                      | 설명                   |
 | ------ | ---------------------------------------- | ---------------------- |
 | GET    | /notices/list?request_num=10&exist_num=0 | 지원공고 리스트 전체검색 |
-| GET    | ~~/notices/list?cond_idx=111~~           | ~~지원공고 리스트 맞춤검색~~ |
+| GET    | /notices/list?cond_idx=111~~           | ~~지원공고 리스트 맞춤검색~~ |
 | GET    | /notices/{noticeIdx}                     | ~~지원공고 상세조회~~   |
 | POST   | /notices                                 | ~~지원공고 추가~~       |
 | PUT    | /notices                                 | ~~지원공고 활성화/비활성화~~ |
@@ -24,12 +24,12 @@
 
 ### Conditions (맞춤조건)
 
-| 메소드 | 경로                   | 설명          |
-| ------ | ---------------------- | ------------- |
-| GET    | /conditions/{cond_idx} | ~~맞춤조건 조회~~ |
-| POST   | /conditions            | ~~맞춤조건 추가~~ |
-| PUT    | /conditions/{cond_idx} | ~~맞춤조건 변경~~ |
-| DELETE | /conditions/{cond_idx} | ~~맞춤조건 삭제~~ |
+| 메소드 | 경로               | 설명          |
+| ------ | ----------------- | ------------- |
+| GET    | /conds/{cond_idx} | ~~맞춤조건 조회~~ |
+| POST   | /conds            | ~~맞춤조건 추가~~ |
+| PUT    | /conds/{cond_idx} | ~~맞춤조건 변경~~ |
+| DELETE | /conds/{cond_idx} | ~~맞춤조건 삭제~~ |
 
 
 
