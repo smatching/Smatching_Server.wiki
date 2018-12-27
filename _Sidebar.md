@@ -6,24 +6,24 @@
 
 -----
 
-### [[API 명세서|API 명세서]]
+### [[API 명세서|https://github.com/smatching/Smatching_Server/wiki#api-%EB%AA%85%EC%84%B8%EC%84%9C]]
 
 #### 로그인 화면
 * [[로그인|로그인]]
 * [[회원가입|회원가입]]
 
 #### 상단 고정바
-* ~~[전체 검색](https://github.com/smatching/Smatching_Server/wiki/%EC%A0%84%EC%B2%B4-%EA%B2%80%EC%83%89)~~
+* ~~[[전체 검색|전체 검색]]~~
 * 알람 내역
 
 #### 홈 탭
-* [맞춤조건 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A1%B0%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
-* [맞춤지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
-* [전체지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EC%A0%84%EC%B2%B4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [[맞춤조건 조회|맞춤조건 조회]]
+* [[맞춤지원사업 목록 조회|맞춤지원사업 목록 조회]]
+* [[전체지원사업 목록 조회|전체지원사업 목록 조회]]
 
 #### 맞춤지원 탭
-* [맞춤조건 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A1%B0%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
-* [맞춤지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
+* [[맞춤조건 조회|맞춤조건 조회]]
+* [[맞춤지원사업 목록 조회|맞춤지원사업 목록 조회]]
 
 #### 맞춤조건 탭 - 맞춤조건 설정
 * 맞춤조건에 해당하는 지원사업 개수 조회 
