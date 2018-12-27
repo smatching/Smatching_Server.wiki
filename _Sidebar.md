@@ -2,7 +2,7 @@
 
 -----
 
-### [URI 명세서](https://github.com/smatching/Smatching_Server/wiki/URI-%EB%AA%85%EC%84%B8%EC%84%9C)
+### [URI 명세서|URI 명세서]
 
 -----
 
