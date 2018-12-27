@@ -22,7 +22,7 @@
 * [전체지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EC%A0%84%EC%B2%B4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 #### 맞춤지원 탭
-* 맞춤조건 조회
+* [맞춤조건 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A1%B0%EA%B1%B4-%EC%A1%B0%ED%9A%8C)
 * [맞춤지원사업 목록 조회](https://github.com/smatching/Smatching_Server/wiki/%EB%A7%9E%EC%B6%A4%EC%A7%80%EC%9B%90%EC%82%AC%EC%97%85-%EB%AA%A9%EB%A1%9D-%EC%A1%B0%ED%9A%8C)
 
 #### 맞춤조건 탭 - 맞춤조건 설정
