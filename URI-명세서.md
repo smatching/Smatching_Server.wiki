@@ -15,7 +15,7 @@
 | 메소드 | 경로                          | 설명                              |
 | ------ | ---------------------------- | --------------------------------- |
 | GET    | /notices/list                | (맞춤or전체) 지원사업 목록정보 조회 |
-| GET    | /notices/count               | (맞춤or전체) 지원사업 개수 조회     |
+| GET    | /notices/number              | (맞춤or전체) 지원사업 개수 조회     |
 | GET    | /notices/detail              | ~~지원공고 상세조회~~              |
 | POST   | /notices/{noticeIdx}         | ~~지원공고 추가~~       |
 | PUT    | /notices/{noticeIdx}         | ~~지원공고 활성화/비활성화~~ |
