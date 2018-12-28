@@ -12,13 +12,14 @@
 
 ### Notices (지원공고)
 
-| 메소드 | 경로                                                | 설명                   |
-| ------ | -------------------------------------------------- | ---------------------- |
-| GET    | /notices/fit?cond_idx=11&request_num=5&exist_num=0 | 맞춤지원사업 목록 조회 |
-| GET    | /notices/all?request_num=5&exist_num=0             | 전체지원사업 목록 조회 |
-| GET    | /notices/detail/{noticeIdx}                        | ~~지원공고 상세조회~~  |
-| POST   | /notices/{noticeIdx}                               | ~~지원공고 추가~~       |
-| PUT    | /notices/{noticeIdx}                               | ~~지원공고 활성화/비활성화~~ |
+| 메소드 | 경로                          | 설명                              |
+| ------ | ---------------------------- | --------------------------------- |
+| GET    | /notices/list                | (맞춤or전체) 지원사업 목록정보 조회 |
+| GET    | /notices/count               | (맞춤or전체) 지원사업 개수 조회     |
+| GET    | /notices/detail              | ~~지원공고 상세조회~~              |
+| POST   | /notices/{noticeIdx}         | ~~지원공고 추가~~       |
+| PUT    | /notices/{noticeIdx}         | ~~지원공고 활성화/비활성화~~ |
+| DELETE | /notices/{noticeIdx}         | ~~지원공고 삭제~~ |
 
 
 
