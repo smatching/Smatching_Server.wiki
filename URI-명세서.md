@@ -6,28 +6,29 @@
 | ------ | -------------------- | ------------------- |
 | POST   | /users               | 회원가입            |
 | POST   | /users/login         | 로그인              |
-| GET    | /users/notifications | ~~회원 알람 내역 조회~~ |
+| GET    | /users/cond          | 유저의 맞춤조건 현황 조회 |
+| GET    | /users/notification  | ~~회원 알람 내역 조회~~ |
 
 
 
-### Notices (지원공고)
+### Notices (지원사업 공고)
 
-| 메소드 | 경로                          | 설명                              |
-| ------ | ---------------------------- | --------------------------------- |
-| GET    | /notices/list                | (맞춤or전체) 지원사업 목록정보 조회 |
-| GET    | /notices/number              | (맞춤or전체) 지원사업 개수 조회     |
-| GET    | /notices/detail              | ~~지원공고 상세조회~~              |
-| POST   | /notices/{noticeIdx}         | ~~지원공고 추가~~       |
-| PUT    | /notices/{noticeIdx}         | ~~지원공고 활성화/비활성화~~ |
-| DELETE | /notices/{noticeIdx}         | ~~지원공고 삭제~~ |
+| 메소드 | 경로                          | 설명                          |
+| ------ | ---------------------------- | ----------------------------- |
+| GET    | /notices/count               | (맞춤or전체) 지원사업 개수 조회 |
+| GET    | /notices/list                | (맞춤or전체) 지원사업 목록 조회 |
+| GET    | /notices                     | ~~지원사업 조회~~          |
+| POST   | /notices                     | ~~지원사업 추가~~              |
+| PUT    | /notices/{noticeIdx}         | ~~지원사업 활성화/비활성화~~    |
+| DELETE | /notices/{noticeIdx}         | ~~지원사업 삭제~~ |
 
 
 
-### Conditions (맞춤조건)
+### Conds (맞춤조건)
 
 | 메소드 | 경로               | 설명          |
 | ------ | ----------------- | ------------- |
-| GET    | /conds/{cond_idx} | ~~맞춤조건 조회~~ |
+| GET    | /conds            | ~~맞춤조건 조회~~ |
 | POST   | /conds            | ~~맞춤조건 추가~~ |
 | PUT    | /conds/{cond_idx} | ~~맞춤조건 변경~~ |
 | DELETE | /conds/{cond_idx} | ~~맞춤조건 삭제~~ |
@@ -38,6 +39,6 @@
 
 | 메소드 | 경로    | 설명                                                  |
 | ------ | ------- | ----------------------------------------------------- |
-| GET    | /search | ~~모든 데이터 대상 검색(지원공고, 창업토크, 사업계획서)~~ |
+| GET    | /search | ~~모든 데이터 대상 검색(지원사업, 창업토크, 사업계획서)~~ |
 
 
