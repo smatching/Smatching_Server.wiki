@@ -30,8 +30,8 @@
 | ------ | ----------------- | ------------- |
 | GET    | /conds            | ~~맞춤조건 조회~~ |
 | POST   | /conds            | ~~맞춤조건 추가~~ |
-| PUT    | /conds/{cond_idx} | ~~맞춤조건 변경~~ |
-| DELETE | /conds/{cond_idx} | ~~맞춤조건 삭제~~ |
+| PUT    | /conds/{condIdx} | ~~맞춤조건 변경~~ |
+| DELETE | /conds/{condIdx} | ~~맞춤조건 삭제~~ |
 
 
 
