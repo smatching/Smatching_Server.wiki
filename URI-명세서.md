@@ -17,7 +17,7 @@
 | ------ | ---------------------------- | ----------------------------- |
 | GET    | /notices/count               | (맞춤or전체) 지원사업 개수 조회 |
 | GET    | /notices/list                | (맞춤or전체) 지원사업 목록 조회 |
-| GET    | /notices                     | ~~지원사업 조회~~          |
+| GET    | /notices                     | ~~지원사업 상세 조회~~          |
 | POST   | /notices                     | ~~지원사업 추가~~              |
 | PUT    | /notices/{noticeIdx}         | ~~지원사업 활성화/비활성화~~    |
 | DELETE | /notices/{noticeIdx}         | ~~지원사업 삭제~~ |
