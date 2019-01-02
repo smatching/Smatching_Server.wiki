@@ -10,6 +10,7 @@
 
 ```
 Authorization : 토큰
+Client : iOS (iOS에서만)
 ```
 
 ### 요청 바디
@@ -39,6 +40,30 @@ Authorization : 토큰
     "status": 200,
     "message": "맞춤조건 알람설정 변경 성공",
     "data": false
+}
+```
+
+**맞춤조건 알람 ON으로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "맞춤조건 알람설정 변경 성공",
+    "data": {
+        "result": true
+    }
+}
+```
+
+**맞춤조건 알람 OFF로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "맞춤조건 알람설정 변경 성공",
+    "data": {
+        "result": false
+    }
 }
 ```
 
