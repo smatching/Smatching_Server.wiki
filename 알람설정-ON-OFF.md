@@ -11,6 +11,7 @@
 
 ```
 Authorization : 토큰
+Client : iOS (iOS에서만)
 ```
 
 ### 요청 바디
@@ -53,6 +54,42 @@ Authorization : 토큰
 }
 ```
 
+**맞춤지원 사업 알람 ON으로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "유저의 맞춤공고 알람설정 변경 성공",
+    "data": {
+        "result": true
+    }
+}
+```
+
+**맞춤지원 사업 알람 OFF로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "유저의 맞춤공고 알람설정 변경 성공",
+    "data": {
+        "result": false
+    }
+}
+```
+
+**유저가 설정한 맞춤조건이 없는 경우(iOS 헤더 추가시)**
+
+```
+{
+    "status": 204,
+    "message": "설정한 맞춤조건이 없습니다.",
+    "data": {
+        "result": false
+    }
+}
+```
+
 ---
 
 **창업토크 알람 ON으로 변경성공**
@@ -72,6 +109,30 @@ Authorization : 토큰
     "status": 200,
     "message": "유저의 창업토크 알람설정 변경 성공",
     "data": false
+}
+```
+
+**창업토크 알람 ON으로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "유저의 창업토크 알람설정 변경 성공",
+    "data": {
+        "result": true
+    }
+}
+```
+
+**창업토크 알람 OFF로 변경성공(iOS 헤더 추가시)**
+
+```
+{
+    "status": 200,
+    "message": "유저의 창업토크 알람설정 변경 성공",
+    "data": {
+        "result": false
+    }
 }
 ```
 
