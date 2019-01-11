@@ -11,6 +11,8 @@
 
 * 세부 기능은 하단의 URI 명세서 참고
 
+![](https://github.com/smatching/Smatching_Server/blob/master/admin_page_screenshot.png)
+
 
 -----
 
