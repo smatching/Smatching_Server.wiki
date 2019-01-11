@@ -1,9 +1,15 @@
-## Smatching Server API 안내 위키 홈
+# Smatching Server API Wiki - Home
 
-Welcome to the Smatching_Server wiki!
 
-URI 명세서, API 명세서를 제공합니다.
+![](https://github.com/smatching/Smatching_Server/blob/master/smatching_symbol_eng.png)
 
+-----
+
+## 관리자 콘솔 (웹 페이지)
+
+* [관리자 페이지 링크](http://54.180.16.120:8080/admin)
+
+* 세부 기능은 하단의 URI 명세서 참고
 
 
 -----
@@ -153,14 +159,6 @@ URI 명세서, API 명세서를 제공합니다.
 ### 사업계획서 탭
 
 * ~~보류~~
-
-
-
-### 관리자 모드 (웹페이지로 구현)
-
-* [관리자 페이지](http://54.180.16.120:8080/admin)
-
-* 기능은 [[URI 명세서|URI 명세서]] 참고
 
 
 -----
